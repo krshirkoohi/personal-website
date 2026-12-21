@@ -633,10 +633,15 @@ footer {
     display: none;
   }
 
+  .wrap {
+    max-width: 1080px;
+    padding-inline: clamp(32px, 5vw, 64px);
+  }
+
   .layout {
     display: grid;
-    grid-template-columns: 320px 1fr;
-    gap: 88px;
+    grid-template-columns: 260px 1fr;
+    gap: 56px;
   }
 
   .side {
