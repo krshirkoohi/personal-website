@@ -192,13 +192,25 @@ h1, h2, h3, h4 {
   padding: 28px 0 0;
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
+  align-items: center;
+  text-align: center;
   gap: 18px;
 }
 
 .hero-m > div:last-child {
   min-width: 0;
   flex: 1 1 140px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.hero-m .badge {
+  align-self: center;
+}
+
+.hero-m .socials {
+  justify-content: center;
 }
 
 .hero-m .portrait {
@@ -620,6 +632,19 @@ footer {
   .hero-m {
     flex-direction: row;
     align-items: flex-end;
+    text-align: left;
+  }
+
+  .hero-m > div:last-child {
+    align-items: flex-start;
+  }
+
+  .hero-m .badge {
+    align-self: flex-start;
+  }
+
+  .hero-m .socials {
+    justify-content: flex-start;
   }
 
   .hero-m .portrait {
